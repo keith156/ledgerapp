@@ -33,11 +33,11 @@ jobs:
           java-version: '17'
           cache: 'gradle'
 
-      - name: Sync Capacitor
-        run: npx cap sync android
-
       - name: Grant Execute Permission for Gradle
         run: chmod +x android/gradlew
+
+      - name: Sync Capacitor
+        run: npx cap sync android
 
       - name: Build Debug APK
         working-directory: android
