@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kazi Ledger</string>
+    <string name="title_activity_main">Kazi Ledger</string>
+    <string name="package_name">com.kazi.ledger</string>
+    <string name="custom_url_scheme">com.kazi.ledger</string>
+</resources>
